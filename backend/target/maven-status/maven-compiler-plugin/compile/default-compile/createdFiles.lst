@@ -1,0 +1,12 @@
+com\devflow\repository\InMemoryTaskRepository.class
+com\devflow\service\TaskServiceImpl$1.class
+com\devflow\DevFlowApplication.class
+com\devflow\service\TaskServiceImpl$3.class
+com\devflow\model\Category.class
+com\devflow\model\Priority.class
+com\devflow\service\TaskService.class
+com\devflow\service\TaskServiceImpl$2.class
+com\devflow\repository\TaskRepository.class
+com\devflow\model\Status.class
+com\devflow\service\TaskServiceImpl.class
+com\devflow\model\Task.class
